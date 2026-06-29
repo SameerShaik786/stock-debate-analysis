@@ -58,7 +58,7 @@ Databases:    PostgreSQL | Redis | Pinecone Vector DB
 
 ### AI & Agent Layer
 - **LangGraph** (stateful multi-agent orchestration)
-- **GPT-4o** via OpenAI API
+- **Groq API** 
 - **LangChain Tools** (custom financial tools)
 - **Pinecone** (vector embeddings for recommendations)
 
